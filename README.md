@@ -84,7 +84,7 @@ Perangkat pendukung lain yang biasa digunakan: VS Code, Jupyter Notebook, Google
 
 ## Kontak
 
-<p align="left">
+<p align="center">
 
 <a href="https://linkedin.com/in/zainal-arifin-9100a3429" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
