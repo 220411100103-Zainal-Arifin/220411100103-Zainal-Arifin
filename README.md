@@ -77,7 +77,7 @@ Perangkat pendukung lain yang biasa digunakan: VS Code, Jupyter Notebook, Google
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/220411100103-Zainal-Arifin/220411100103-Zainal-Arifin/main/assets/mountain-banner.svg" width="100%" alt="mountain banner" />
+  <img src="https://github.com/220411100103-Zainal-Arifin/220411100103-Zainal-Arifin/blob/main/mountain-banner.svg" width="100%" alt="mountain banner" />
 </p>
 
 ---
