@@ -101,9 +101,3 @@ Perangkat pendukung lain yang biasa digunakan: VS Code, Jupyter Notebook, Google
 </p>
 
 <p align="center"><i>Terima kasih telah mengunjungi profil ini.</i></p>
-
-
-
-ini bagian overview di githubku, aku ingin memperbarui sesuai dengan apa yang sudah kulakukan
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Fresh+Graduate+of+Informatics+Engineering;Machine+Learning+%26+NLP+Enthusiast;Web+Developer+%7C+Python+%7C+PHP;Building+Web+%26+Machine+Learning+Projects" alt="Typing SVG" />
