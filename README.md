@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/220411100103-Zainal-Arifin/220411100103-Zainal-Arifin/main/gunung_banner.gif" width="100%" alt="Animasi pixel art pegunungan dengan burung beterbangan" />
-</p>
-
 <h1 align="center">Zainal Arifin</h1>
 
 <p align="center">
@@ -116,6 +112,12 @@ Instalasi sistem operasi, konfigurasi access point, switch, dan printer, pengkab
 - **Jaringan komputer:** IP addressing, subnetting, dan gateway melalui studi kasus di Cisco Packet Tracer.
 - **Integrasi REST API:** latihan CRUD dengan Laravel sebagai persiapan memahami bridging SIMRS (BPJS dan SATUSEHAT).
 - **LLM lokal:** eksplorasi Ollama untuk proyek karakter AI 3D interaktif.
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/220411100103-Zainal-Arifin/220411100103-Zainal-Arifin/main/gunung_banner.gif" width="100%" alt="Animasi pixel art pegunungan dengan burung beterbangan" />
+</p>
 
 ---
 
