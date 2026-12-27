@@ -116,7 +116,7 @@ Instalasi sistem operasi, konfigurasi access point, switch, dan printer, pengkab
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/220411100103-Zainal-Arifin/220411100103-Zainal-Arifin/main/gunung_banner.gif" width="100%" alt="Animasi pixel art pegunungan dengan burung beterbangan" />
+  <img src="https://cdn.jsdelivr.net/gh/220411100103-Zainal-Arifin/220411100103-Zainal-Arifin@main/gunung_banner.gif" width="100%" alt="Animasi pixel art pegunungan dengan burung beterbangan" />
 </p>
 
 ---
